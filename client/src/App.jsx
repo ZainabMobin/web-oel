@@ -1,7 +1,11 @@
 import React, { useEffect, useState } from 'react';
 import { Zap, ShoppingCart } from 'lucide-react';
 import ZenHome from './components/ZenHome';
+import ZenCatalog from './components/ZenCatalog';
+import ZenCheckoutModal from './components/ZenCheckoutModal';
 import ArcadeHome from './components/ArcadeHome';
+import ArcadeCatalog from './components/ArcadeCatalog';
+import ArcadeCheckoutModal from './components/ArcadeCheckoutModal';
 
 const defaultProducts = [
   { _id: '1', name: 'Pulse Wireless Gaming Mouse', category: 'Mice', price: 85, stockStatus: 'In stock', voltsReward: 170, badge: 'HOT DEAL', badgeType: 'amber', imageType: 'mouse' },
@@ -128,10 +132,29 @@ export default function App() {
             subtotal={subtotal}
             onViewCart={() => setCheckoutOpen(true)}
           />
-        ) : (          
-          <p> Error: Could not find page</p>
+        ) : (
+          <ZenCatalog
+            products={filteredProducts}
+            category={category}
+            setCategory={setCategory}
+            search={search}
+            setSearch={setSearch}
+            onAddToCart={handleAddToCart}
+            cartCount={cartCount}
+            subtotal={subtotal}
+            onViewCart={() => setCheckoutOpen(true)}
+          />
         )}
 
+        {checkoutOpen && (
+          <ZenCheckoutModal
+            cart={cart}
+            onClose={() => setCheckoutOpen(false)}
+            onUpdateQty={handleUpdateQty}
+            onRemove={handleRemove}
+            onCheckout={handleCheckout}
+          />
+        )}
       </div>
     );
   }
@@ -170,9 +193,37 @@ export default function App() {
           onViewCart={() => setCheckoutOpen(true)}
         />
       ) : (
-          <p> Error: Could not find page</p>
+        <ArcadeCatalog
+          products={filteredProducts}
+          category={category}
+          setCategory={setCategory}
+          search={search}
+          setSearch={setSearch}
+          onAddToCart={handleAddToCart}
+          user={user}
+          useVolts={useVolts}
+          setUseVolts={setUseVolts}
+          cartCount={cartCount}
+          subtotal={subtotal}
+          discount={discount}
+          total={total}
+          onViewCart={() => setCheckoutOpen(true)}
+          toast={toast}
+        />
       )}
 
+      {checkoutOpen && (
+        <ArcadeCheckoutModal
+          cart={cart}
+          user={user}
+          useVolts={useVolts}
+          setUseVolts={setUseVolts}
+          onClose={() => setCheckoutOpen(false)}
+          onUpdateQty={handleUpdateQty}
+          onRemove={handleRemove}
+          onCheckout={handleCheckout}
+        />
+      )}
     </div>
   );
 }
