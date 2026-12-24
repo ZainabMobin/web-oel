@@ -9,6 +9,361 @@ body {
   -webkit-font-smoothing: antialiased;
 }
 
+/* Shared Layout Helpers */
+.hero-graphic {
+  position: relative;
+  width: 220px;
+  height: 220px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.cart-preview-info {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+/* zen landing */
+.zen-container {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 32px 24px 56px;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  color: #0f172a;
+}
+
+.zen-hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 32px;
+  padding: 40px 48px;
+  margin-bottom: 36px;
+  background: linear-gradient(135deg, #f8fafc 0%, #f5f3ff 100%);
+  border: 1px solid #e2e8f0;
+  border-radius: 20px;
+}
+
+.zen-hero-content {
+  max-width: 480px;
+}
+
+.zen-kicker {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  color: #7c3aed;
+  margin-bottom: 12px;
+}
+
+.zen-hero-title {
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 800;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  color: #0f172a;
+  margin: 0 0 14px;
+}
+
+.zen-hero-sub {
+  font-size: 15px;
+  line-height: 1.6;
+  color: #475569;
+  margin: 0 0 24px;
+}
+
+.zen-graphic {
+  opacity: 0.85;
+}
+
+.zen-zap-icon {
+  position: absolute;
+  fill: #d8b4fe;
+  color: #a78bfa;
+  opacity: 0.7;
+}
+
+.zen-primary-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 11px 20px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #ffffff;
+  background-color: #0f172a;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.15s ease;
+}
+
+.zen-primary-btn:hover {
+  background-color: #1e293b;
+  transform: translateY(-1px);
+}
+
+.zen-section-title {
+  font-size: 16px;
+  font-weight: 700;
+  color: #0f172a;
+  margin: 0 0 14px;
+}
+
+.zen-cat-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+  margin-bottom: 32px;
+}
+
+.zen-cat-card {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 16px 20px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #1e293b;
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease, transform 0.15s ease;
+}
+
+.zen-cat-card:hover {
+  border-color: #c4b5fd;
+  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.05);
+  transform: translateY(-1px);
+}
+
+.zen-cat-icon {
+  color: #334155;
+}
+
+.zen-cart-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 18px 24px;
+  background-color: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+}
+
+.zen-cart-icon {
+  color: #475569;
+}
+
+.zen-cart-meta {
+  font-size: 12px;
+  color: #64748b;
+  margin-bottom: 2px;
+}
+
+.zen-cart-total {
+  font-family: monospace, mono, consolas, 'Courier New', Courier;
+  font-size: 18px;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.zen-cart-subtotal-label {
+  font-size: 13px;
+  font-weight: 500;
+  color: #64748b;
+}
+
+/* arcade landing */
+.arcade-container {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 32px 24px 56px;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  color: #f8fafc;
+}
+
+.arcade-hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 32px;
+  padding: 40px 48px;
+  margin-bottom: 36px;
+  background: radial-gradient(circle at top right, rgba(124, 58, 237, 0.22), transparent 55%),
+              linear-gradient(135deg, #0b1120 0%, #111827 100%);
+  border: 1px solid rgba(167, 139, 250, 0.25);
+  border-radius: 20px;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.35);
+}
+
+.arcade-hero-content {
+  max-width: 480px;
+}
+
+.arcade-kicker {
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  color: #22d3ee;
+  margin-bottom: 12px;
+}
+
+.arcade-hero-title {
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 900;
+  line-height: 1.08;
+  letter-spacing: -0.02em;
+  margin: 0 0 14px;
+}
+
+.text-light {
+  color: #f8fafc;
+}
+
+.text-cyan {
+  color: #00e5ff;
+  text-shadow: 0 0 18px rgba(0, 229, 255, 0.35);
+}
+
+.arcade-hero-sub {
+  font-size: 15px;
+  line-height: 1.6;
+  color: #94a3b8;
+  margin: 0 0 24px;
+}
+
+.arcade-zap-icon {
+  position: absolute;
+  fill: #7c3aed;
+  color: #a78bfa;
+  opacity: 0.85;
+  filter: drop-shadow(0 0 16px rgba(124, 58, 237, 0.65));
+}
+
+.arcade-cyan-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 11px 20px;
+  font-size: 14px;
+  font-weight: 700;
+  color: #0b1120;
+  background-color: #00e5ff;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  box-shadow: 0 0 16px rgba(0, 229, 255, 0.25);
+  transition: background-color 0.2s ease, transform 0.15s ease, box-shadow 0.2s ease;
+}
+
+.arcade-cyan-btn:hover {
+  background-color: #22d3ee;
+  transform: translateY(-1px);
+  box-shadow: 0 0 22px rgba(0, 229, 255, 0.45);
+}
+
+.arcade-purple-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 11px 20px;
+  font-size: 14px;
+  font-weight: 700;
+  color: #ffffff;
+  background: linear-gradient(135deg, #7c3aed, #6d28d9);
+  border: 1px solid rgba(167, 139, 250, 0.35);
+  border-radius: 10px;
+  cursor: pointer;
+  transition: filter 0.2s ease, transform 0.15s ease;
+}
+
+.arcade-purple-btn:hover {
+  filter: brightness(1.12);
+  transform: translateY(-1px);
+}
+
+.arcade-section-title {
+  font-size: 16px;
+  font-weight: 700;
+  color: #f8fafc;
+  margin: 0 0 14px;
+}
+
+.arcade-cat-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+  margin-bottom: 32px;
+}
+
+.arcade-cat-card {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 16px 20px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #e2e8f0;
+  background-color: #111827;
+  border: 1px solid rgba(148, 163, 184, 0.2);
+  border-radius: 12px;
+  cursor: pointer;
+  transition: border-color 0.2s ease, background-color 0.2s ease, transform 0.15s ease;
+}
+
+.arcade-cat-card:hover {
+  border-color: rgba(0, 229, 255, 0.6);
+  background-color: #162033;
+  transform: translateY(-1px);
+}
+
+.arcade-cat-icon {
+  color: #00e5ff;
+}
+
+.arcade-cart-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 18px 24px;
+  background-color: #111827;
+  border: 1px solid rgba(167, 139, 250, 0.25);
+  border-radius: 14px;
+}
+
+.arcade-cart-icon {
+  color: #22d3ee;
+}
+
+.arcade-cart-meta {
+  font-size: 12px;
+  color: #94a3b8;
+  margin-bottom: 2px;
+}
+
+.arcade-cart-total {
+  font-size: 18px;
+  font-weight: 800;
+  font-family: monospace, mono, consolas, 'Courier New', Courier;
+  color: #f8fafc;
+}
+
+.arcade-cart-subtotal-label {
+  font-size: 12px;
+  font-weight: 500;
+  color: #94a3b8;
+}
+
+
 /* ---------- ZEN MODE ---------- */
 .zen-shell {
   min-height: 100vh;

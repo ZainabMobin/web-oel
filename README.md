@@ -10,7 +10,7 @@ A full-stack **MERN (MongoDB, Express, React, Node.js)** gaming peripherals stor
 - Creative context: user themes on an electronic store dealing wtih general customers, and dedicated gamers with high spec equipment requirements.
 - Gamification: buying perks and point-based system based on products bought.
 - Item list management: In memory management on React and backend use of MongoDB models for persistent storage
-- Responsive design: 
+- Responsive design: Media queries in index.css file caters to responsive-ness
 
 ## Project Structure
 ```
