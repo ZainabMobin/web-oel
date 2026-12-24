@@ -16,4 +16,19 @@ A full-stack **MERN (MongoDB, Express, React, Node.js)** gaming peripherals stor
 ```
 voltflow-mern/
 ├── wireframes
+└── client/          # React + Vite frontend
+    └── src/
+        ├── components/  # ZenHome, ArcadeHome
+        ├── App.jsx
+        └── index.css
+```
+
+## Quick Start
+
+### . Frontend (`client`)
+
+```bash
+cd client
+npm install
+npm run dev    # Runs React app on http://localhost:5173
 ```
