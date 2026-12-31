@@ -70,6 +70,17 @@ const sampleProducts = [
     badge: 'FAN FAVORITE',
     badgeType: 'purple',
     imageType: 'keyboard'
+  },
+  {
+    sku: 'vf-head-07',
+    name: 'Aero Pro Wired Gaming Headset',
+    category: 'Audio',
+    price: 64.00,
+    stockStatus: 'In stock',
+    voltsReward: 130,
+    badge: 'NEW DROP',
+    badgeType: 'cyan',
+    imageType: 'headset'
   }
 ];
 
@@ -93,4 +104,4 @@ async function runSeed() {
 runSeed().catch((err) => {
   console.error('Seed error:', err);
   process.exit(1);
-});git 
+})
