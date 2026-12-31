@@ -47,6 +47,29 @@ const sampleProducts = [
     badge: 'VOLT BOOST',
     badgeType: 'violet',
     imageType: 'headset'
+  },
+  // --- New products added ---
+  {
+    sku: 'vf-mouse-05',
+    name: 'Apex Ultralight Wired Mouse',
+    category: 'Mice',
+    price: 54.00,
+    stockStatus: 'In stock',
+    voltsReward: 110,
+    badge: 'NEW DROP',
+    badgeType: 'cyan',
+    imageType: 'mouse'
+  },
+  {
+    sku: 'vf-kb-06',
+    name: 'Core 65 Compact Mechanical Keyboard',
+    category: 'Keyboards',
+    price: 78.00,
+    stockStatus: 'In stock',
+    voltsReward: 155,
+    badge: 'FAN FAVORITE',
+    badgeType: 'purple',
+    imageType: 'keyboard'
   }
 ];
 
@@ -70,4 +93,4 @@ async function runSeed() {
 runSeed().catch((err) => {
   console.error('Seed error:', err);
   process.exit(1);
-});
+});git 
