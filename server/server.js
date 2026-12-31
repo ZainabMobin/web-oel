@@ -14,7 +14,8 @@ const fallbackProducts = [
   { _id: '1', sku: 'vf-mouse-01', name: 'Pulse Wireless Gaming Mouse', category: 'Mice', price: 85.00, stockStatus: 'In stock', voltsReward: 170, badge: 'HOT DEAL', badgeType: 'amber', imageType: 'mouse' },
   { _id: '2', sku: 'vf-ctrl-02', name: 'Nova Wireless Controller', category: 'Controllers', price: 42.00, stockStatus: 'In stock', voltsReward: 85, badge: 'PLAYER PICK', badgeType: 'purple', imageType: 'controller' },
   { _id: '3', sku: 'vf-kb-03', name: 'Shift 75 Mechanical Keyboard', category: 'Keyboards', price: 60.00, stockStatus: 'In stock', voltsReward: 120, badge: 'FLASH BONUS', badgeType: 'cyan', imageType: 'keyboard' },
-  { _id: '4', sku: 'vf-head-04', name: 'Echo Wireless Gaming Headset', category: 'Audio', price: 110.00, stockStatus: 'Low stock', voltsReward: 220, badge: 'VOLT BOOST', badgeType: 'violet', imageType: 'headset' }
+  { _id: '4', sku: 'vf-head-04', name: 'Echo Wireless Gaming Headset', category: 'Audio', price: 110.00, stockStatus: 'Low stock', voltsReward: 220, badge: 'VOLT BOOST', badgeType: 'violet', imageType: 'headset' },
+  { _id: '5', sku: 'vf-head-07', name: 'Aero Pro Wired Gaming Headset', category: 'Audio', price: 64.00, stockStatus: 'In stock', voltsReward: 130, badge: 'NEW DROP', badgeType: 'cyan', imageType: 'headsetPro' }
 ];
 
 let fallbackUser = {
